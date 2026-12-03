@@ -7,11 +7,7 @@ from .prediccion import predecir_base
 from .residual import construir_dataset, entrenar, feats
 
 
-def main(salida=os.environ.get("SALIDA", "salida")):
-    vec = Vecinos(ROOT)
-    X, y, _ = construir_dataset(vec, ROOT)
-    modelo = entrenar(X, y)
-
+def predecir_test(vec, modelo):
     rows = []
     for f in sorted(glob.glob(ROOT + "/test/*__horizontal_well.csv")):
         wid = os.path.basename(f).split("__")[0]
@@ -22,8 +18,14 @@ def main(salida=os.environ.get("SALIDA", "salida")):
             i0 = np.where(~tailm)[0].max()
             pred[tail] = pred[tail] + SHRINK * modelo.predict(feats(h, pred, tail, i0, len(tail)))
         rows.append(pd.DataFrame({"id": [f"{wid}_{i}" for i in tail], "tvt": pred[tail]}))
+    return pd.concat(rows, ignore_index=True)
 
-    sub = pd.concat(rows, ignore_index=True)
+
+def main(salida=os.environ.get("SALIDA", "salida")):
+    vec = Vecinos(ROOT)
+    X, y, _ = construir_dataset(vec, ROOT)
+    modelo = entrenar(X, y)
+    sub = predecir_test(vec, modelo)
     ss = pd.read_csv(ROOT + "/sample_submission.csv")
     sub = ss[["id"]].merge(sub, on="id", how="left")
     sub["tvt"] = sub["tvt"].fillna(0.0)

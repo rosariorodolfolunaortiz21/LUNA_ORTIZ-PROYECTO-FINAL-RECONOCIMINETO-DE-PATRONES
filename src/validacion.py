@@ -5,7 +5,7 @@ from .residual import nuevo_modelo
 
 
 def rmse_baseline_constante(root):
-    """Linea base: TVT constante igual al ultimo valor conocido, evaluada en la cola de cada pozo."""
+    """Linea base: TVT constante igual al ultimo valor conocido, en la cola de cada pozo."""
     se, n = 0.0, 0
     for wid in ids_train(root):
         h = leer_pozo(wid, "train", root)
