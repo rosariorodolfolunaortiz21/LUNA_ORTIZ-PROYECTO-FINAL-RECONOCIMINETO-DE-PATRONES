@@ -1,0 +1,5 @@
+kaggle
+pandas
+numpy
+scipy
+scikit-learn

@@ -1,0 +1,10 @@
+experimento,idea,rmse_validacion,lb_publico,lb_privado,resultado
+1,TVT constante (linea base),15.910,,,base
+2,Estructura plana k=1,107.495,104.672,106.485,empeora
+3,Extrapolar pendiente del TVT,32.672,,,empeora
+4,Vecinos IDW k=0.25,13.824,,,mejora
+5,Vecinos IDW a=0.3 b=0.3,13.750,13.510,13.294,mejora
+6,Vecinos con plano local,895.402,,,roto
+7,Alineacion GR vs typewell alpha 0.25,12.702 (base 12.657),,,no mejora
+8,Alineacion GR vs GR previo alpha 0.25,12.914 (base 12.657),,,no mejora
+9,Vecinos + GBM residual shrink 0.75,13.158,12.702,12.350,mejora
