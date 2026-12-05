@@ -8,3 +8,4 @@ experimento,idea,rmse_validacion,lb_publico,lb_privado,resultado
 7,Alineacion GR vs typewell alpha 0.25,12.702 (base 12.657),,,no mejora
 8,Alineacion GR vs GR previo alpha 0.25,12.914 (base 12.657),,,no mejora
 9,Vecinos + GBM residual shrink 0.75,13.158,12.702,12.350,mejora
+10,Busqueda de hiperparametros del GBM residual (mejor 100 iteraciones),12.996 (actual 13.024),,,sin mejora real
