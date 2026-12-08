@@ -131,7 +131,7 @@ entrenamiento con los 773 pozos y predicción) tarda unos 28 segundos en Codespa
 
 - Envío final: **privado 12.350, público 12.702**.
 - Lugar equivalente (puntaje privado en la tabla privada final): **4281 de 6125 equipos**, es
-  decir, el 69.9 % superior.
+  decir, dentro del 69.9 % superior (por debajo de la mediana).
 - Capturas en `leaderboard/`: la tabla del leaderboard privado (descargada el 3 de diciembre de
   2026) y la pestaña de envíos.
 
@@ -150,12 +150,12 @@ Ideas leídas (solo ideas, no usamos código de ellas):
 
 ## 8. Equipo y uso de IA
 
-**Equipo:** <<Rosario>>
+**Equipo:** Rosario Rodolfo Luna Ortiz (individual)
 
 **Uso de IA declarado.** Se usó Claude (Anthropic) como asistente. Ayudó a plantear la ruta por
 escalones, a escribir el código de `src/` y de las libretas, a interpretar los resultados y a
 redactar este reporte. Los modelos se eligieron con la validación local por pozo, y las
-ejecuciones y los envíos a Kaggle se hicieron desde la cuenta de la autora.
+ejecuciones y los envíos a Kaggle se hicieron desde la cuenta de Rosario Rodolfo Luna Ortiz.
 
 ## 9. Cómo reproducirlo
 
