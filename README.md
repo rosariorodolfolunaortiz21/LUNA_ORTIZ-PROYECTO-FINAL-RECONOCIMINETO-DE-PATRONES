@@ -1,7 +1,7 @@
 # Predicción de geología de pozos (ROGII) — proyecto integrador
 
 Competencia de Kaggle: **ROGII - Wellbore Geology Prediction** (cerrada; envíos tardíos).
-Integrante y usuario de Kaggle: Rosario Rodolfo Luna Ortiz — `TU_USUARIO`
+Integrante y usuario de Kaggle: Rosario Rodolfo Luna Ortiz — `rosariolunaortiz`
 
 Estructura del repositorio:
 
